@@ -12,7 +12,7 @@
     <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4 gap-2">
         <h4 class="fw-bold m-0">Inventory Details</h4>
         <div class="d-flex flex-wrap gap-2">
-            <a href="{{ route('inventory-management.pdf', $inventory->inventory_id) }}" 
+            <a href="{{ route('admin.inventory.pdf', $inventory->inventory_id) }}" 
                class="btn btn-outline-danger btn-sm">
                 <i class="fas fa-arrow-up-right-from-square me-1"></i> Export PDF
             </a>
@@ -97,7 +97,7 @@
                 </div>
             </div>
             <div class="text-end mt-3">
-                <a href="{{ route('product.show', ['id' => $inventory->product->product_id]) }}" 
+                <a href="{{ route('admin.product.show', ['product' => $inventory->product->product_id]) }}" 
                    class="btn btn-outline-primary fw-bold">
                     <i class="fas fa-eye me-2"></i> View Product Details
                 </a>

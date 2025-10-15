@@ -72,7 +72,7 @@ class POSController extends Controller
                 $validated['change'] ?? 0 
             );
     
-            return redirect()->route('point_of_sale.index')->with('success', 'Sale transaction completed successfully!');
+            return redirect()->back()->with('success', 'Sale transaction completed successfully!');
         } catch (\Throwable $e) {
             report($e);
             return response()->view('error.admin500');

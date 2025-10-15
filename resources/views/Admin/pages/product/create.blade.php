@@ -14,7 +14,7 @@
                     text: {!! json_encode(session('success_redirect')) !!}, confirmButtonText: 'OK'
                 }).then((result) => {
                     if (result.isConfirmed) {
-                        window.location.href = "{{ route('product.index') }}";
+                        window.location.href = "{{ route('admin.product.index') }}";
                     }
                 });
             });

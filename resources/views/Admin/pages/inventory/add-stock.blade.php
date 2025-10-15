@@ -1,6 +1,6 @@
 <div class="modal fade" id="addStockModal" tabindex="-1" aria-labelledby="addStockModalLabel" aria-hidden="true">
     <div class="modal-dialog">
-        <form method="POST" action="{{ route('inventory-management.addStock', ['id' => $inventory->inventory_id]) }}">
+        <form method="POST" action="{{ route('admin.inventory.addStock', ['inventory' => $inventory->inventory_id]) }}">
             @csrf
             <div class="modal-content border-0 shadow-lg rounded-3">
                 <div class="modal-header bg-primary text-white">

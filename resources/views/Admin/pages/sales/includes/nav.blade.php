@@ -2,19 +2,19 @@
     <ul class="nav nav-tabs">
         <li class="nav-item">
             <a class="nav-link {{ request('sale_type') === 'all' || !request('sale_type') ? 'active' : '' }}"
-               href="{{ route('sales-management.index', ['sale_type' => 'all']) }}">
+               href="{{ route('admin.sales.index', ['sale_type' => 'all']) }}">
                 All
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {{ request('sale_type') === 'online_order' ? 'active' : '' }}"
-               href="{{ route('sales-management.index', ['sale_type' => 'online_order']) }}">
+               href="{{ route('admin.sales.index', ['sale_type' => 'online_order']) }}">
                  Online Order
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {{ request('sale_type') === 'walk_in' ? 'active' : '' }}"
-               href="{{ route('sales-management.index', ['sale_type' => 'walk_in']) }}">
+               href="{{ route('admin.sales.index', ['sale_type' => 'walk_in']) }}">
                  Walk-in
             </a>
         </li>

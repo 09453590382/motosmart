@@ -27,7 +27,7 @@
                 @enderror
             </div>
             <div class="mt-4">
-                <button type="submit" id="forgotButton" class="btn btn-primary w-100 py-2">
+                <button type="submit" id="forgotButton" class="btn btn-primary w-100 py-2 btn-login">
                     <span class="btn-text">Send Reset Link</span>
                     <span class="btn-loader spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
                 </button>

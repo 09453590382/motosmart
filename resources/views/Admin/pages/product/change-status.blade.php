@@ -1,7 +1,7 @@
 <div class="modal fade" id="statusModal{{ $product->product_id }}" tabindex="-1" 
     aria-labelledby="statusModalLabel{{ $product->product_id }}" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-        <form method="POST" action="{{ route('product.status', ['id' => $product->product_id]) }}">
+        <form method="POST" action="{{ route('admin.product.status', ['id' => $product->product_id]) }}">
            @csrf
             <div class="modal-content border-0 shadow">
                 <div class="modal-header {{ $product->status === 'Active' ? 'bg-danger' : 'bg-primary' }} text-white">

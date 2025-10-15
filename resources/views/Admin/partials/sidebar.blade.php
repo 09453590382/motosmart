@@ -10,26 +10,26 @@
         <div class="bg-white p-2 border-end sidebar">
             <ul class="nav flex-column" style="font-size: 13px;">
                 <li class="nav-item mb-2">
-                    <a href="{{ route('dashboard.index') }}" class="nav-link 
-                    {{ request()->routeIs('dashboard.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.dashboard.index') }}" class="nav-link 
+                    {{ request()->routeIs('admin.dashboard.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-house ms-3 me-1"></i> Dashboard
                     </a>
                 </li>
                 <li class="nav-item mb-2">
-                    <a href="{{ route('inventory-management.index') }}" class="nav-link   
-                    {{ request()->routeIs('inventory-management.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.inventory.index') }}" class="nav-link   
+                    {{ request()->routeIs('admin.inventory.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-boxes ms-3 me-1"></i> Inventory
                     </a>
                 </li>
                 <li class="nav-item mb-2">
-                    <a href="{{ route('point_of_sale.index') }}" class="nav-link   
-                    {{ request()->routeIs('point_of_sale.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.index') }}" class="nav-link   
+                    {{ request()->routeIs('admin.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-cash-register ms-3 me-1"></i> Point of Sale
                     </a>
                 </li>
                 <li class="nav-item mb-2">
-                    <a href="{{ route('sales-management.index') }}" class="nav-link   
-                    {{ request()->routeIs('sales-management.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.sales.index') }}" class="nav-link   
+                    {{ request()->routeIs('admin.sales.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-credit-card ms-3 me-1"></i> Sales
                     </a>
                 </li>
@@ -40,14 +40,14 @@
                         <i class="fas fa-shopping-bag me-2"></i> E-commerce
                     </a>
                     <ul id="ecommerceSubmenu" class="collapse list-unstyled ps-5 {{ request()->routeIs($EcommerceSubmenuRoutes) ? 'show' : '' }}">
-                        <li><a href="{{ route('product.index') }}" 
-                            class="nav-link {{ request()->routeIs('product.index') ? 'text-primary' : 'text-dark' }}">Products</a></li>
-                        <li><a href="{{ route('order-management.index') }}" 
-                            class="nav-link {{ request()->routeIs('order-management.index') ? 'text-primary' : 'text-dark' }}">Order</a></li>
-                        <li><a href="{{ route('customer.index') }}" 
-                            class="nav-link {{ request()->routeIs('customer.index') ? 'text-primary' : 'text-dark' }}">Customer</a></li>
-                        <li><a href="{{ route('promo.index') }}" 
-                            class="nav-link {{ request()->routeIs('promo.index') ? 'text-primary' : 'text-dark' }}">Promo & Discount</a></li>
+                        <li><a href="{{ route('admin.product.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.product.index') ? 'text-primary' : 'text-dark' }}">Products</a></li>
+                        <li><a href="{{ route('admin.order-management.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.order-management.index') ? 'text-primary' : 'text-dark' }}">Order</a></li>
+                        <li><a href="{{ route('admin.customer.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.customer.index') ? 'text-primary' : 'text-dark' }}">Customer</a></li>
+                        <li><a href="{{ route('admin.promo.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.promo.index') ? 'text-primary' : 'text-dark' }}">Promo & Discount</a></li>
                     </ul>
                 </li>
                 <li class="nav-item mb-2">
@@ -57,23 +57,23 @@
                         <i class="fa-solid fa-user-gear me-2"></i> Services
                     </a>
                     <ul id="serviceSubmenu" class="collapse list-unstyled ps-5 {{ request()->routeIs($ServiceSubmenuRoutes) ? 'show' : '' }}">
-                        <li><a href="{{ route('service-management.index') }}" 
-                            class="nav-link {{ request()->routeIs('service-management.index') ? 'text-primary' : 'text-dark' }}">Service List</a></li>
+                        <li><a href="{{ route('admin.service-management.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.service-management.index') ? 'text-primary' : 'text-dark' }}">Service List</a></li>
                         <li>
-                        <li><a href="{{ route('service-booking.index') }}" 
-                            class="nav-link {{ request()->routeIs('service-booking.index') ? 'text-primary' : 'text-dark' }}">Booking</a></li>
+                        <li><a href="{{ route('admin.service-booking.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.service-booking.index') ? 'text-primary' : 'text-dark' }}">Booking</a></li>
                         <li>
                     </ul>
                 </li>                
                 <li class="nav-item mb-2">
-                    <a href="{{ route('messages.index') }}" class="nav-link   
-                    {{ request()->routeIs('messages.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.messages.index') }}" class="nav-link   
+                    {{ request()->routeIs('admin.messages.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-comment ms-3 me-1"></i> Messages
                     </a>
                 </li>
                 <li class="nav-item mb-2">
-                    <a href="{{ route('setting.index')}}" class="nav-link 
-                        {{ request()->routeIs('setting.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    <a href="{{ route('admin.settings.index')}}" class="nav-link 
+                        {{ request()->routeIs('admin.settings.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-gear ms-3 me-1"></i> Settings
                     </a>
                 </li>

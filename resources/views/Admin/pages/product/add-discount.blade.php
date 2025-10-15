@@ -1,6 +1,6 @@
 <div class="modal fade" id="addDiscountModal" tabindex="-1" aria-labelledby="addDiscountModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-        <form method="POST" action="{{ route('modal.discount', ['id' => $product->product_id]) }}">
+        <form method="POST" action="{{ route('admin.product.discount', ['id' => $product->product_id]) }}">
             @csrf
             <div class="modal-content border-0 shadow">
                 <div class="modal-header bg-danger text-white">

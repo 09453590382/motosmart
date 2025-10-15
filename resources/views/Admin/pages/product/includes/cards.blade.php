@@ -1,7 +1,7 @@
 <div class="d-flex justify-content-between align-items-center p-2 mt-3">
     <h4 class="fw-bold m-0">Product Management</h4>
     <div>           
-        <a href="{{ route('product.create') }}" class="btn btn-primary">
+        <a href="{{ route('admin.product.create') }}" class="btn btn-primary">
             <i class="fa fa-plus me-2"></i> <span>Add new product</span>
         </a>
     </div>

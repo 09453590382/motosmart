@@ -2,19 +2,19 @@
     <ul class="nav nav-tabs">
         <li class="nav-item">
             <a class="nav-link {{ request('status') === null ? 'active' : '' }}"
-               href="{{ route('product.index') }}">
+               href="{{ route('admin.product.index') }}">
                 All
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {{ request('status') === 'active' ? 'active' : '' }}"
-               href="{{ route('product.index', ['status' => 'active']) }}">
+               href="{{ route('admin.product.index', ['status' => 'active']) }}">
                 Active
             </a>
         </li>
         <li class="nav-item">
             <a class="nav-link {{ request('status') === 'inactive' ? 'active' : '' }}"
-               href="{{ route('product.index', ['status' => 'inactive']) }}">
+               href="{{ route('admin.product.index', ['status' => 'inactive']) }}">
                 Inactive
             </a>
         </li>

@@ -16,7 +16,7 @@
                         <div class="flex-grow-1">
                             <div class="d-flex justify-content-between align-items-center">
                                 <div class="fw-bold" style="font-size:14px;">{{ $item['name'] }}</div>
-                                <form method="POST" action="{{ route('point_of_sale.cart.remove', $id) }}">
+                                <form method="POST" action="{{ route('admin.cart.remove', $id) }}">
                                     @csrf
                                     <button type="submit" class="btn btn-sm btn-outline-danger">
                                         <i class="fas fa-trash"></i>

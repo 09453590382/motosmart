@@ -1,7 +1,7 @@
 <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
-            <form method="POST" action="{{ route('point_of_sale.pos.checkout') }}">
+            <form method="POST" action="{{ route('admin.checkout') }}">
                 @csrf
                 <div class="modal-header">
                     <h5 class="modal-title" id="checkoutModalLabel">Complete Checkout</h5>

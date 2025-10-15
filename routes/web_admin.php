@@ -41,17 +41,22 @@ Route::middleware(['admin'])->prefix('admin')->name('admin.')->group(function ()
 
     // Inventory
     Route::resource('inventory', InventoryController::class);
+    Route::get('/export/all', [InventoryController::class, 'exportAll'])->name('inventory.export.all');
+    Route::get('/{id}/pdf', [InventoryController::class, 'exportPDF'])->name('inventory.pdf');
+    Route::post('/{inventory}/add-stock', [InventoryController::class, 'create'])->name('inventory.addStock');
+
 
     // Products
     Route::resource('product', ProductController::class);
     Route::post('product/{id}/status', [ProductController::class, 'status'])->name('product.status');
+    Route::post('/{id}/discount', [ProductController::class, 'discount'])->name('product.discount');
 
     // POS
     Route::prefix('pos')->group(function(){
-        Route::get('/', [POSController::class, 'index'])->name('pos.index');
-        Route::post('/cart/add/{product}', [POSController::class, 'addToCart'])->name('pos.cart.add');
-        Route::post('/cart/remove/{product}', [POSController::class, 'removeFromCart'])->name('pos.cart.remove');
-        Route::post('/checkout', [POSController::class, 'checkout'])->name('pos.checkout');
+        Route::get('/', [POSController::class, 'index'])->name('index');
+        Route::post('/cart/add/{product}', [POSController::class, 'addToCart'])->name('cart.add');
+        Route::post('/cart/remove/{product}', [POSController::class, 'removeFromCart'])->name('cart.remove');
+        Route::post('/checkout', [POSController::class, 'checkout'])->name('checkout');
     });
 
     // Sales

@@ -2,12 +2,10 @@
 @section('content')
 @include('components.ModalAlertSuccess')
 @include('components.ModalAlertError')
-
 <div class="p-2 mt-3">
     <div class="row">
         <div class="col-md-8">
             @include('admin.pages.pos.includes.filter')
-
             <div class="row g-3" style="max-height: 75vh; overflow-y: auto;">
                 @if ($product->isEmpty())
                     <div class="text-center my-5">
@@ -18,7 +16,7 @@
                     @foreach ($product as $item)
                         <div class="col-md-4 col-sm-6">
                             <div class="card h-100 shadow-sm">
-                                <a href="{{ route('product.show', $item->product_id) }}" class="text-decoration-none text-dark">
+                                <a href="{{ route('admin.product.show', $item->product_id) }}" class="text-decoration-none text-dark">
                                     <div class="d-flex align-items-center justify-content-center position-relative">
                                         <img src="{{ $item->image ? asset($item->image) : asset('images/placeholder.png') }}" 
                                              alt="" style="height:200px; max-height:180%; max-width:100%; object-fit:contain;">
@@ -53,7 +51,7 @@
                                                 <span class="fw-bold text-success">₱ {{ number_format($item->sale_price, 2) }}</span>
                                             </p>
                                         @endif
-                                        <form method="POST" action="{{ route('point_of_sale.cart.add', $item->product_id) }}">
+                                        <form method="POST" action="{{ route('admin.cart.add', $item->product_id) }}">
                                             @csrf
                                             @if($item->inventory->available_stock <= 0)
                                                 <button type="submit" class="btn btn-sm btn-danger w-100" disabled>
