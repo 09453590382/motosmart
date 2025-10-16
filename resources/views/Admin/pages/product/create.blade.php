@@ -1,6 +1,5 @@
 @extends('admin.layouts.admin')
 @section('content')
-@include('components.AdminLoader')
 <div class="mt-2 mb-2">
     <a href="{{ url()->previous() }}" class="text-decoration-none small text-muted">
         <i class="fas fa-arrow-left me-1"></i> Back
