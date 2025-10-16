@@ -25,6 +25,6 @@
             @include('admin.partials.footer')
         </div>
     </div>
-    @include('components.AdminLoader')
 </body>
+<script src="{{ asset('script/button.js')}}"></script>
 </html>

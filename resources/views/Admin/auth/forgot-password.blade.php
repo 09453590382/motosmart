@@ -37,6 +37,6 @@
             </div>
         </form>
     </div>
-    <script src="{{ asset('script/admin/button.js')}}"></script>
+    <script src="{{ asset('script/button.js')}}"></script>
 </body>
 </html>

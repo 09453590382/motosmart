@@ -6,9 +6,7 @@
                     <img src="{{ $shop->shop_logo ? asset($shop->shop_logo) : asset('images/primary-logo.png')}}" alt="" width="50">
                     {{ $shop->shop_name}}
                 </a>
-                <form class="d-flex w-50">
-                    <input class="form-control" type="search" placeholder="Search for motorcycle parts, accessories..." aria-label="Search">
-                </form>
+
                 <div class="d-flex align-items-center">
                     <a href="{{ route('cart.index') }}" class="nav-link me-3 d-flex align-items-center">
                         <i class="fas fa-shopping-cart text-primary"></i>

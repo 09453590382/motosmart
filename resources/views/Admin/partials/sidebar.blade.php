@@ -2,9 +2,8 @@
     $EcommerceSubmenuRoutes = ['product.*', 'order-management.*', 'customer.*', 'refund.*', 'promo.*'];
 @endphp
 @php
-    $ServiceSubmenuRoutes = ['service-management.*' , 'service-booking.*'];
+    $ServiceSubmenuRoutes = ['services.*' , 'bookings.*'];
 @endphp
-@include('components.AdminLoader')
 <div id="sidebarWrapper">
     <aside>
         <div class="bg-white p-2 border-end sidebar">
@@ -23,7 +22,7 @@
                 </li>
                 <li class="nav-item mb-2">
                     <a href="{{ route('admin.pos.index') }}" class="nav-link   
-                    {{ request()->routeIs('admin.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
+                    {{ request()->routeIs('admin.pos.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-cash-register ms-3 me-1"></i> Point of Sale
                     </a>
                 </li>

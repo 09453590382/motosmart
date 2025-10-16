@@ -72,4 +72,5 @@
         {{ $services->links('pagination::bootstrap-5') }}
     </div>
 </div>
+<script src="{{ asset('script/button.js')}}"></script>
 @endsection

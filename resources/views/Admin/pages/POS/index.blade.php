@@ -75,7 +75,6 @@
                 @endif
             </div>
         </div>
-
         @include('admin.pages.pos.includes.checkout')
     </div>
 </div>

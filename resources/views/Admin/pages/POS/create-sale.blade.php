@@ -42,7 +42,10 @@
                     <input type="hidden" id="change" name="change">
                 </div>
                 <div class="modal-footer">
-                    <button type="submit" class="btn btn-success w-100">Confirm Payment</button>
+                    <button type="submit" class="btn btn-success w-100">
+                        <span class="btn-text">Confirm Payment</span>
+                        <span class="btn-loader spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                    </button>
                 </div>
             </form>
         </div>
@@ -52,3 +55,4 @@
     window.orderTotal = {{ $subtotal ?? 0 }};
 </script>
 <script src="{{ asset('script/admin/calculator.js')}}"></script>
+<script src="{{ asset('script/button.js')}}"></script>

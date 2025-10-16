@@ -14,7 +14,7 @@
                     </div>
                     <h6 class="fw-bold">Visit Us</h6>
                     <p class="text-muted small mb-1">Our Address</p>
-                    <p class="mb-0">{{ $shop->barangay }}{{ $shop->city }}{{ $shop->province }}</p>
+                    <p class="mb-0">{{ $shop->barangay }}, {{ $shop->city }}, {{ $shop->province }}</p>
                 </div>
             </div>
         </div>
@@ -43,21 +43,5 @@
             </div>
         </div>
     </div>
-    <div class="mt-5">
-        <h3 class="text-center mb-3">Our Location</h3>
-        <div id="map" class="rounded shadow-sm" style="height: 400px; width: 100%;"></div>
-    </div>
 </div>
-<script>
-    var map = L.map('map').setView([10.293324560972122, 123.89850251950725], 13);
-
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(map);
-
-    L.marker([10.293324560972122, 123.89850251950725])
-        .addTo(map)
-        .bindPopup("{{ $shop->shop_address }}")
-        .openPopup();
-</script>
 @endsection

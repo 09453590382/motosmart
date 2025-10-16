@@ -19,8 +19,9 @@ Route::prefix('auth')->name('auth.')->group(function () {
     Route::get('google', [GoogleController::class, 'redirectToGoogle'])->name('google.login');
     Route::get('google/callback', [GoogleController::class, 'handleGoogleCallback'])->name('google.callback');
     Route::get('facebook/redirect', [FacebookController::class, 'redirect'])->name('facebook.redirect');
-    Route::get('facebook/callback', [FacebookController::class, 'callback'])->name('facebook.callback');    
+    Route::get('facebook/callback', [FacebookController::class, 'callback'])->name('facebook.callback');
 
     // Logout
     Route::post('/', [LogoutController::class, 'logout'])->name('logout');
 });
+
