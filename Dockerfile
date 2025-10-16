@@ -1,7 +1,5 @@
-# Use official PHP image with Laravel extensions
-FROM php:8.2-cli
+FROM php:8.2-fpm
 
-# Set working directory
 WORKDIR /var/www/html
 
 # Install system dependencies
@@ -23,14 +21,11 @@ COPY . .
 # Install PHP dependencies
 RUN composer install --no-dev --optimize-autoloader
 
-# Copy .env example if .env doesn't exist
+# Copy .env if it doesn't exist
 RUN if [ ! -f .env ]; then cp .env.example .env; fi
 
 # Generate application key
 RUN php artisan key:generate
 
-# Expose port using Render's environment variable
-EXPOSE $PORT
-
-# Start the application (run migrations first)
-CMD php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=$PORT
+# Run migrations on container start
+CMD php artisan migrate --force && php-fpm
