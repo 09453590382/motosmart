@@ -29,5 +29,5 @@ RUN mkdir -p storage/framework/{sessions,views,cache} storage/logs \
 # Expose Render's port
 EXPOSE $PORT
 
-# Start app on the Render-assigned port
+# Start app
 CMD php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=$PORT
