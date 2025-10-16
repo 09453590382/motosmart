@@ -1,5 +1,5 @@
-# Use official PHP image with extensions for Laravel
-FROM php:8.2-fpm
+# Use official PHP image with Laravel extensions
+FROM php:8.2-cli
 
 # Set working directory
 WORKDIR /var/www/html
@@ -29,13 +29,8 @@ RUN if [ ! -f .env ]; then cp .env.example .env; fi
 # Generate application key
 RUN php artisan key:generate
 
-# Cache configs, routes, views
-RUN php artisan config:cache
-RUN php artisan route:cache
-RUN php artisan view:cache
+# Expose port using Render's environment variable
+EXPOSE $PORT
 
-# Expose port 10000
-EXPOSE 10000
-
-# Start the Laravel application using PHP-FPM
-CMD ["php-fpm"]
+# Start the application (run migrations first)
+CMD php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=$PORT
