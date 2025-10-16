@@ -1,4 +1,4 @@
-<div class="p-4 card border-0 shadow mb-4">
+<div class="p-4 card mb-4">
     <div class="d-flex justify-content-between align-items-center mb-2">
         <div class="fw-bold" style="font-size:14px;">Sold Products Progress</div>
         <div class="text-muted small">

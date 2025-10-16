@@ -1,5 +1,5 @@
 <h6 class="fw-bold">Store Settings</h6>
-<form action="{{ route('setting.updateStoreDetails', $shop->shop_id) }}" method="POST">
+<form action="{{ route('admin.settings.store', $shop->shop_id) }}" method="POST">
     @csrf
     <div class="mb-3 d-flex align-items-center">
         <label for="store-name" class="form-label me-3" style="width: 140px;">Shop Name</label>
@@ -9,7 +9,7 @@
                onchange="this.form.submit()">
     </div>
 </form>
-<form action="{{ route('setting.updateStoreDetails', $shop->shop_id) }}" method="POST">
+<form action="{{ route('admin.settings.store', $shop->shop_id) }}" method="POST">
     @csrf
     <div class="mb-3 d-flex align-items-center justify-content-between">
         <label for="store-address" class="form-label" style="width: 140px;">Shop Address</label>
@@ -39,7 +39,7 @@
                value="{{ old('province', $shop->province) }}" readonly>
     </div>
 </div>
-<form action="{{ route('setting.updateStoreDetails', $shop->shop_id) }}" method="POST" enctype="multipart/form-data">
+<form action="{{ route('admin.settings.store', $shop->shop_id) }}" method="POST" enctype="multipart/form-data">
     @csrf
     <div class="mb-3 d-flex align-items-center">
         <label for="shop-logo" class="form-label me-3" style="width: 140px;">Shop Logo</label>

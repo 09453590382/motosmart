@@ -27,7 +27,7 @@
                                             {{ $product->product_name }}
                                         </td>
                                         <td class="text-center">
-                                            <a href="{{ route('product.show', ['id' => $product->product_id]) }}" 
+                                            <a href="{{ route('admin.product.show', ['id' => $product->product_id]) }}" 
                                                class="btn btn-sm btn-outline-primary">
                                                 <i class="fa fa-eye me-1"></i> View
                                             </a>

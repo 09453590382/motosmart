@@ -51,7 +51,7 @@
                                                 <span class="fw-bold text-success">₱ {{ number_format($item->sale_price, 2) }}</span>
                                             </p>
                                         @endif
-                                        <form method="POST" action="{{ route('admin.cart.add', $item->product_id) }}">
+                                        <form method="POST" action="{{ route('admin.pos.cart.add', $item->product_id) }}">
                                             @csrf
                                             @if($item->inventory->available_stock <= 0)
                                                 <button type="submit" class="btn btn-sm btn-danger w-100" disabled>

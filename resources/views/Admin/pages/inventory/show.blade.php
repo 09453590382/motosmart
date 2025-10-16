@@ -97,7 +97,7 @@
                 </div>
             </div>
             <div class="text-end mt-3">
-                <a href="{{ route('admin.product.show', ['product' => $inventory->product->product_id]) }}" 
+                <a href="{{ route('admin.product.show', ['id' => $inventory->product->product_id]) }}" 
                    class="btn btn-outline-primary fw-bold">
                     <i class="fas fa-eye me-2"></i> View Product Details
                 </a>

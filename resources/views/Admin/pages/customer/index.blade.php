@@ -55,7 +55,7 @@
                                 @endif
                             </td>
                             <td class="text-center">
-                                <a href="{{ route('customer.showPurchase', $customer->customer_id) }}" 
+                                <a href="{{ route('admin.customer.show', $customer->customer_id) }}" 
                                    class="btn btn-sm btn-primary" 
                                    title="View Customer">
                                     <i class="fas fa-eye me-2"></i>View

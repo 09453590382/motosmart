@@ -1,6 +1,6 @@
 <div class="modal fade" id="editServiceModal{{ $service->service_id }}" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-md">
-        <form action="{{ route('service-management.update', $service->service_id) }}" method="POST">
+        <form action="{{ route('admin.services.update', $service->service_id) }}" method="POST">
             @csrf
             <div class="modal-content shadow-sm border-0">
                 <div class="modal-header bg-light">

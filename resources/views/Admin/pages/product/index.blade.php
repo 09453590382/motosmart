@@ -40,7 +40,7 @@
                                      width="40" class="rounded">
                             </td>
                             <td>
-                                <a href="{{ route('admin.product.show', ['product' => $product->product_id]) }}" class="text-decoration-none">
+                                <a href="{{ route('admin.product.show', ['id' => $product->product_id]) }}" class="text-decoration-none">
                                     {{ $product->product_name }}
                                 </a>
                             </td>
@@ -62,7 +62,7 @@
                             </td>
                             <td class="text-center">
                                 <div class="btn-group btn-group-sm">
-                                    <a href="{{ route('admin.product.show', ['product' => $product->product_id]) }}" 
+                                    <a href="{{ route('admin.product.show', ['id' => $product->product_id]) }}" 
                                         class="btn btn-outline-primary text-decoration-none">
                                         <i class="fas fa-eye"></i> View
                                     </a>

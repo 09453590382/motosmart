@@ -3,7 +3,7 @@
         <h4 class="fw-bold mb-1 promo">Promos & Discounts Management</h4>
     </div>
     @if ($promo->isNotEmpty())
-        <a href="{{ route('promo.create') }}" class="btn btn-outline-primary shadow-sm">
+        <a href="{{ route('admin.promo.create') }}" class="btn btn-outline-primary shadow-sm">
             <i class="fa fa-plus me-1"></i> New Promo
         </a>
     @endif

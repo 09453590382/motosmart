@@ -1,7 +1,7 @@
 <div class="modal fade" id="createServiceModal" tabindex="-1" aria-labelledby="createServiceModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content shadow-sm border-0">
-            <form action="{{ route('service-management.store') }}" method="POST">
+            <form action="{{ route('admin.services.store') }}" method="POST">
                 @csrf
                 <div class="modal-header bg-primary text-white">
                     <h5 class="modal-title fw-bold" id="createServiceModalLabel">

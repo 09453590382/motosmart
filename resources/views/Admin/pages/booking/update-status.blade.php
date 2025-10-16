@@ -1,7 +1,7 @@
 <div class="modal fade" id="manageStatusModal{{ $booking->booking_id }}" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
-            <form method="POST" action="{{ route('service-booking.updateStatus', $booking->booking_id) }}">
+            <form method="POST" action="{{ route('admin.bookings.update', $booking->booking_id) }}">
                 @csrf
                 <div class="modal-header">
                     <h5 class="modal-title">Manage Booking Status # <span class="fw-bold">{{ $booking->code}}</span></h5>

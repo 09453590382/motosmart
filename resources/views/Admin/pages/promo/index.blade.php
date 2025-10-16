@@ -1,5 +1,7 @@
 @extends('admin.layouts.admin')
 @section('content')
+@include('components.ModalAlertSuccess')
+@include('components.ModalAlertError')
 <div class="mt-3 p-2">
     @include('admin.pages.promo.includes.cards')
     @include('admin.pages.promo.includes.nav')
@@ -8,7 +10,7 @@
             <div class="text-center my-5">
                 <img src="{{ asset('images/empty.gif') }}" alt="No Products" style="width: 180px;">
                 <p class="text-muted mt-3 mb-0">No promotions found.</p>
-                <a href="{{ route('promo.create') }}" class="btn btn-outline-primary mt-2">
+                <a href="{{ route('admin.promo.create') }}" class="btn btn-outline-primary mt-2">
                     <i class="fa fa-plus me-1"></i> Create Promo
                 </a>
             </div>
@@ -41,7 +43,7 @@
                                         </button>
                                         <div class="modal fade" id="reactivateModal{{ $promos->id }}" tabindex="-1" aria-labelledby="reactivateModalLabel{{ $promos->id }}" aria-hidden="true">
                                             <div class="modal-dialog">
-                                                <form method="POST" action="{{ route('promo.reactivate', $promos->id) }}">
+                                                <form method="POST" action="{{ route('admin.promo.reactivate', $promos->id) }}">
                                                     @csrf
                                                     @method('PATCH')
                                                     <div class="modal-content">

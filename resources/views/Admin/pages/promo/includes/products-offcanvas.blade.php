@@ -40,13 +40,16 @@
     document.addEventListener('DOMContentLoaded', () => {
         const form = document.querySelector('form.create');
         const offcanvas = document.getElementById('productDrawer');
-
+    
         form.addEventListener('submit', () => {
             form.querySelectorAll('input[name="product_ids[]"]').forEach(el => el.remove());
-
-            const selected = offcanvas.querySelectorAll('.product-checkbox:checked');
     
-            selected.forEach(chk => {
+            const desktopChecked = document.querySelectorAll('#ajax-products .product-checkbox:checked');
+            const mobileChecked = offcanvas.querySelectorAll('.product-checkbox:checked');
+    
+            const allChecked = [...desktopChecked, ...mobileChecked];
+    
+            allChecked.forEach(chk => {
                 const clone = document.createElement('input');
                 clone.type = 'hidden';
                 clone.name = 'product_ids[]';
@@ -55,5 +58,6 @@
             });
         });
     });
-    </script>
+</script>
+    
     

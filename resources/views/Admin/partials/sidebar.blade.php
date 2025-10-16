@@ -22,7 +22,7 @@
                     </a>
                 </li>
                 <li class="nav-item mb-2">
-                    <a href="{{ route('admin.index') }}" class="nav-link   
+                    <a href="{{ route('admin.pos.index') }}" class="nav-link   
                     {{ request()->routeIs('admin.index') ? 'rounded bg-primary-subtle text-primary' : 'text-dark' }}">
                         <i class="fa-solid fa-cash-register ms-3 me-1"></i> Point of Sale
                     </a>
@@ -42,8 +42,8 @@
                     <ul id="ecommerceSubmenu" class="collapse list-unstyled ps-5 {{ request()->routeIs($EcommerceSubmenuRoutes) ? 'show' : '' }}">
                         <li><a href="{{ route('admin.product.index') }}" 
                             class="nav-link {{ request()->routeIs('admin.product.index') ? 'text-primary' : 'text-dark' }}">Products</a></li>
-                        <li><a href="{{ route('admin.order-management.index') }}" 
-                            class="nav-link {{ request()->routeIs('admin.order-management.index') ? 'text-primary' : 'text-dark' }}">Order</a></li>
+                        <li><a href="{{ route('admin.orders.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.orders.index') ? 'text-primary' : 'text-dark' }}">Order</a></li>
                         <li><a href="{{ route('admin.customer.index') }}" 
                             class="nav-link {{ request()->routeIs('admin.customer.index') ? 'text-primary' : 'text-dark' }}">Customer</a></li>
                         <li><a href="{{ route('admin.promo.index') }}" 
@@ -57,11 +57,11 @@
                         <i class="fa-solid fa-user-gear me-2"></i> Services
                     </a>
                     <ul id="serviceSubmenu" class="collapse list-unstyled ps-5 {{ request()->routeIs($ServiceSubmenuRoutes) ? 'show' : '' }}">
-                        <li><a href="{{ route('admin.service-management.index') }}" 
-                            class="nav-link {{ request()->routeIs('admin.service-management.index') ? 'text-primary' : 'text-dark' }}">Service List</a></li>
+                        <li><a href="{{ route('admin.services.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.services.index') ? 'text-primary' : 'text-dark' }}">Service List</a></li>
                         <li>
-                        <li><a href="{{ route('admin.service-booking.index') }}" 
-                            class="nav-link {{ request()->routeIs('admin.service-booking.index') ? 'text-primary' : 'text-dark' }}">Booking</a></li>
+                        <li><a href="{{ route('admin.bookings.index') }}" 
+                            class="nav-link {{ request()->routeIs('admin.bookings.index') ? 'text-primary' : 'text-dark' }}">Booking</a></li>
                         <li>
                     </ul>
                 </li>                

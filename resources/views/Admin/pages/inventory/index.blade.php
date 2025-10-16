@@ -47,7 +47,7 @@
                                 <td>{{ $product->inventory->code ?? 'N/A' }}</td>
                                 <td>
                                     @if ($product->inventory)
-                                        <a href="{{ route('admin.inventory.show', ['inventory' => $product->inventory->inventory_id]) }}"
+                                        <a href="{{ route('admin.inventory.show', ['id' => $product->inventory->inventory_id]) }}"
                                         class="text-decoration-none fw-medium">
                                             {{ $product->product_name }}
                                         </a>
@@ -76,7 +76,7 @@
                                 <td class="text-muted">{{ $product->created_at->format('M-d-Y') }}</td>
                                 <td class="text-center">
                                     <div class="btn-group btn-group-sm" role="group">
-                                        <a href="{{ route('admin.inventory.show', ['inventory' => $product->inventory->inventory_id ?? 0]) }}" 
+                                        <a href="{{ route('admin.inventory.show', ['id' => $product->inventory->inventory_id ?? 0]) }}" 
                                         class="btn btn-outline-primary" title="View Details">
                                             <i class="fas fa-eye"></i>
                                         </a>

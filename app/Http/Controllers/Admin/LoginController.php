@@ -6,6 +6,8 @@ use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Str;
 use App\Models\User;
 use Illuminate\Http\RedirectResponse;
 
@@ -56,6 +58,14 @@ class LoginController extends Controller
             return back()->withErrors(['email' => 'No admin account found with this email.']);
         }
 
+        $token = Str::random(64);
+        $user->verification_token = $token;
+        $user->save();
+
+        Mail::send('emails.admin-reset-password', ['token' => $token, 'user' => $user], function ($message) use ($user) {
+            $message->to($user->email);
+            $message->subject('MotoSmart AI - Admin Password Reset');
+        });
 
         return back()->with('status', 'Reset link sent! Please check your email.');
     }
@@ -74,6 +84,7 @@ class LoginController extends Controller
         ]);
 
         $user = User::where('verification_token', $request->token)->where('role_id', 1)->firstOrFail();
+
         $user->password = Hash::make($request->password);
         $user->verification_token = null;
         $user->save();

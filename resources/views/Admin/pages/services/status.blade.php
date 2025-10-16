@@ -1,6 +1,6 @@
 <div class="modal fade" id="statusServiceModal{{ $service->service_id }}" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-        <form action="{{ route('service-management.toggleStatus', $service->service_id) }}" method="POST">
+        <form action="{{ route('admin.services.status', $service->service_id) }}" method="POST">
             @csrf
             <div class="modal-content shadow-sm border-0">
                 <div class="modal-header {{ $service->status === 'Active' ? 'bg-danger' : 'bg-success' }} text-white">

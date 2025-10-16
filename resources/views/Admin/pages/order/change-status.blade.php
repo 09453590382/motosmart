@@ -35,7 +35,7 @@
                     }
                 @endphp
 
-                <form method="POST" action="{{ route('order-management.updateStatus', $order->order_id) }}">
+                <form method="POST" action="{{ route('admin.orders.update', $order->order_id) }}">
                     @csrf
                     <label class="form-label fw-semibold d-block mb-2">Update Order Status</label>
                     @if($order->status == 'completed')

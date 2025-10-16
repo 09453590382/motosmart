@@ -11,7 +11,7 @@
         $emoji = '🌙';
     }
 @endphp
-<div class="card border-0 shadow">
+<div class="card">
     <div class="row g-0">
         <div class="col-md-6">
             <div class="p-4">

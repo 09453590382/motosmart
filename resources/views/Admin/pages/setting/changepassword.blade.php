@@ -1,7 +1,7 @@
 <div class="modal fade" id="changePasswordModal" tabindex="-1" aria-labelledby="changePasswordModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
-            <form id="changePasswordForm" action="{{ route('setting.changePassword', $admin->user_id) }}" method="POST">
+            <form id="changePasswordForm" action="{{ route('admin.settings.password', $admin->user_id) }}" method="POST">
                 @csrf
                 <div class="modal-header">
                     <h5 class="modal-title" id="changePasswordModalLabel">Change Password</h5>

@@ -2,7 +2,7 @@
 @section('content')
 <div class="d-flex justify-content-between align-items-center p-2 mt-3">
     <h4 class="fw-bold mb-0">Sale Management</h4>
-    <a href="{{ route('admin.index') }}" class="btn btn-primary">
+    <a href="{{ route('admin.pos.index') }}" class="btn btn-primary">
         <i class="fa fa-plus me-2"></i> Add New Sale
     </a>
 </div>

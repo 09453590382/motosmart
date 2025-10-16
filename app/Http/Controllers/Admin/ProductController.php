@@ -52,7 +52,7 @@ class ProductController extends Controller
 
         try {
             $this->productService->createProduct($request);
-            return redirect()->route('product.create')
+            return redirect()->route('admin.product.create')
                 ->with('success_redirect', 'Product published successfully!');
         } catch (\Throwable $e) {
             report($e);

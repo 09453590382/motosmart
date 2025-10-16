@@ -1,4 +1,4 @@
-<form action="{{ route('setting.updateAdminAccount', $admin->user_id) }}" method="POST">
+<form action="{{ route('admin.settings.admin', $admin->user_id) }}" method="POST">
     <div class="d-flex align-items-center justify-content-between">
         <h6 class="fw-bold">System Administrator</h6>
         <div class="mb-3 d-flex align-items-center">

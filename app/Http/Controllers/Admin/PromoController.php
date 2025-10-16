@@ -61,7 +61,7 @@ class PromoController extends Controller
 
         try {
             $this->promoService->createPromo($request);
-            return redirect()->route('promo.index')->with('success', 'Promo applied to selected products.');
+            return redirect()->route('admin.promo.index')->with('success', 'Promo applied to selected products.');
         } catch (\Throwable $e) {
             report($e); 
             return response()->view('error.admin500');
@@ -77,6 +77,6 @@ class PromoController extends Controller
 
         $this->promoService->reactivatePromo($id, $request->start_date, $request->expiry_date);
 
-        return redirect()->route('promo.index')->with('success', 'Promo reactivated successfully.');
+        return redirect()->route('admin.promo.index')->with('success', 'Promo reactivated successfully.');
     }
 }

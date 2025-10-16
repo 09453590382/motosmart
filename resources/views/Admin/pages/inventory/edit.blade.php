@@ -1,6 +1,6 @@
 <div class="modal fade" id="actionModal{{ $product->product_id }}" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-md">
-        <form action="{{ route('admin.inventory.update', $product->product_id)}}" method="POST">
+        <form action="{{ route('admin.inventory.edit', $product->product_id)}}" method="POST">
             @csrf
             <div class="modal-content shadow-sm border-0">
                 <div class="modal-header bg-light">

@@ -9,7 +9,7 @@
             <div class="d-flex overflow-auto">
                 @if(!$customers->isEmpty())
                     @foreach($customers as $customer)
-                        <a href="{{ route('messages.index', $customer->user_id) }}"
+                        <a href="{{ route('admin.messages.index', $customer->user_id) }}"
                             class="d-flex flex-column align-items-center text-decoration-none me-3">
                             <img src="{{ $customer->profile ?? asset('profile/customer.webp') }}" 
                                  alt="Profile Picture" width="50" height="50" class="rounded-circle mb-1">
@@ -25,7 +25,7 @@
             <ul class="list-group p-2">
                 @if(!$customers->isEmpty())
                     @foreach($customers as $customer)
-                        <a href="{{ route('messages.index', $customer->user_id) }}"
+                        <a href="{{ route('admin.messages.index', $customer->user_id) }}"
                             class="d-flex align-items-center p-2 text-decoration-none border-bottom">
                             <img src="{{ $customer->profile ?? asset('profile/customer.webp') }}" 
                                  alt="Profile Picture" width="30" class="rounded-circle me-2">
@@ -67,7 +67,7 @@
                 @endif
             </div>
             @if($selectedUser)
-                <form action="{{ route('messages.send', $selectedUser->user_id) }}" method="POST" class="d-flex">
+                <form action="{{ route('admin.messages.send', $selectedUser->user_id) }}" method="POST" class="d-flex">
                     @csrf
                     <input type="text" name="content" class="form-control me-2" placeholder="Type a message..." required>
                     <button type="submit" class="btn btn-success">Send</button>

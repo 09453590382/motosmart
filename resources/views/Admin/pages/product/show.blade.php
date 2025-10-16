@@ -51,7 +51,7 @@
                     </div>
                 </div>
                 <div class="text-end">
-                    <a href="{{ route('admin.inventory.show', ['inventory' => $product->inventory->inventory_id]) }}" 
+                    <a href="{{ route('admin.inventory.show', ['id' => $product->inventory->inventory_id]) }}" 
                     class="btn btn-outline-primary fw-bold"><i class="fas fa-eye me-2"></i>View inventory details</a>
                 </div>
             </div>

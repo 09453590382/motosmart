@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('lastname', 100)->nullable();
             $table->string('email', 255)->unique();
             $table->string('password', 255)->nullable();
-            $table->integer('verification_token')->nullable();
+            $table->string('verification_token', 128)->nullable();
             $table->string('profile')->nullable();
             $table->string('avatar')->nullable();
             $table->boolean('is_seeded')->default(false);

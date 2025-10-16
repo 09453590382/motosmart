@@ -1,5 +1,5 @@
 <h6 class="fw-bold">Order & Payment Settings</h6>
-<form action="{{ route('setting.updateOrderSettings', $shop->shop_id) }}" method="POST">
+<form action="{{ route('admin.settings.order', $shop->shop_id) }}" method="POST">
     @csrf
     <input type="hidden" name="enable_direct_buy" value="0">
     <div class="mb-3 d-flex align-items-center justify-content-between">
@@ -12,7 +12,7 @@
         </div>
     </div>
 </form>
-<form action="{{ route('setting.updateOrderSettings', $shop->shop_id) }}" method="POST">
+<form action="{{ route('admin.settings.order', $shop->shop_id) }}" method="POST">
     @csrf
     <div class="mb-3 d-flex align-items-center justify-content-between">
         <label class="form-label me-3">Nationwide Delivery</label>
@@ -45,7 +45,7 @@
     </div>
 </form>
 
-<form action="{{ route('setting.updateOrderSettings', $shop->shop_id) }}" method="POST">
+<form action="{{ route('admin.settings.order', $shop->shop_id) }}" method="POST">
     @csrf
     <div class="mb-3 d-flex align-items-center">
         <label for="shipping_fee" class="form-label me-3" style="width: 120px;">Delivery Fee</label>
@@ -55,7 +55,7 @@
     </div>
 </form>
 @foreach (['cod' => 'Cash on Delivery', 'gcash' => 'GCash', 'maya' => 'Maya'] as $method => $label)
-    <form action="{{ route('setting.updateOrderSettings', $shop->shop_id) }}" method="POST">
+    <form action="{{ route('admin.settings.order', $shop->shop_id) }}" method="POST">
         @csrf
         <input type="hidden" name="payment_{{ $method }}" value="0">
         <div class="mb-3 d-flex align-items-center justify-content-between">

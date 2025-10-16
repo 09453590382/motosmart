@@ -26,7 +26,7 @@ class CustomerController extends Controller
         }
     }
 
-    public function showPurchase($customerId)
+    public function show($customerId)
     {
         try {
             [$customer, $purchaseHistory] = $this->customerService->getCustomerPurchaseHistory($customerId);

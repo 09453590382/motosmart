@@ -45,7 +45,7 @@ class MessagesController extends Controller
             $this->messageService->sendMessage($user, $request->content);
 
             return redirect()
-                ->route('messages.index', $user->user_id)
+                ->route('admin.messages.index', $user->user_id)
                 ->with('success', 'Message sent successfully.');
         } catch (\Throwable $e) {
             report($e); 
